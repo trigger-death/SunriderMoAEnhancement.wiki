@@ -1,5 +1,3 @@
-# Dialogue Window
-
 The dialogue window has been switched to that used in Liberation Day along with the color-coded outlining applied to names and text.
 
 ## Features
