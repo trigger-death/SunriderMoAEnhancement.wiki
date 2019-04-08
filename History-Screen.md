@@ -1,5 +1,3 @@
-# History Screen
-
 The History screen is a port of Liberation Day's history screen for importing Mask of Arcadius saves. This time it's use is to input First Arrival saves for those few people who want to start with the Mask of Arcadius campaign directly.
 
 ### Spoiler Warning: This page has images showing choices made during the First Arrival Campaign, do not go any further if you do not want to be spoiled.
