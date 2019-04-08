@@ -1,5 +1,3 @@
-# Load/Save Screen
-
 The Load and Save screen are improvements of the Liberation Day screens.
 
 ## Features
