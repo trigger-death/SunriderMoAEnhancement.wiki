@@ -1,5 +1,3 @@
-# Preferences Screen
-
 The Preferences screen is a modification of the Liberation Day Preferences screen without any major changes.
 
 ## Features
